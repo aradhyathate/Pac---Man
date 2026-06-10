@@ -149,7 +149,7 @@ A Swing Timer updates the game every 50 milliseconds (~20 FPS) to provide smooth
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/pacman-game-java.git
+git clone https://github.com/aradhyathate/pacman-game-java.git
 ```
 
 2. Navigate to the project folder
